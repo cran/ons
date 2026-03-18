@@ -41,7 +41,17 @@ rate of change or the index level.
 }
 \examples{
 \donttest{
-ons_cpi(from = "2020-01-01")
+op <- options(ons.cache_dir = tempdir())
+try(ons_cpi(from = "2020-01-01"))
+options(op)
 }
 
 }
+\seealso{
+Other economic indicators: 
+\code{\link{ons_gdp}()},
+\code{\link{ons_monthly_gdp}()},
+\code{\link{ons_population}()},
+\code{\link{ons_productivity}()}
+}
+\concept{economic indicators}

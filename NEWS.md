@@ -1,3 +1,18 @@
+# ons 0.1.3
+
+* Examples now wrapped in `try()` to handle transient ONS API failures
+  gracefully during CRAN checks.
+
+# ons 0.1.2
+
+* Removed non-existent pkgdown URL from DESCRIPTION.
+
+# ons 0.1.1
+
+* Examples now cache to `tempdir()` instead of the user's home directory,
+  fixing CRAN policy compliance for `\donttest` examples.
+* Cache directory is now configurable via `options(ons.cache_dir = ...)`.
+
 # ons 0.1.0
 
 * Initial release.

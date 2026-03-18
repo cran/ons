@@ -30,7 +30,10 @@ from the ONS. Available from 1993.
 }
 \examples{
 \donttest{
-ons_public_finances(from = "2020-01-01")
+op <- options(ons.cache_dir = tempdir())
+try(ons_public_finances(from = "2020-01-01"))
+options(op)
 }
 
 }
+\concept{public finances}

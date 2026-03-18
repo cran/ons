@@ -30,7 +30,17 @@ experimental index-based estimate, available from 1997.
 }
 \examples{
 \donttest{
-ons_monthly_gdp(from = "2020-01-01")
+op <- options(ons.cache_dir = tempdir())
+try(ons_monthly_gdp(from = "2020-01-01"))
+options(op)
 }
 
 }
+\seealso{
+Other economic indicators: 
+\code{\link{ons_cpi}()},
+\code{\link{ons_gdp}()},
+\code{\link{ons_population}()},
+\code{\link{ons_productivity}()}
+}
+\concept{economic indicators}

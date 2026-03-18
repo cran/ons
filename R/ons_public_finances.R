@@ -19,9 +19,12 @@
 #'
 #' @examples
 #' \donttest{
-#' ons_public_finances(from = "2020-01-01")
+#' op <- options(ons.cache_dir = tempdir())
+#' try(ons_public_finances(from = "2020-01-01"))
+#' options(op)
 #' }
 #'
+#' @family public finances
 #' @export
 ons_public_finances <- function(from  = NULL,
                                 to    = NULL,

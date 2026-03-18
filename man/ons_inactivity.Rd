@@ -31,7 +31,16 @@ from 1971.
 }
 \examples{
 \donttest{
-ons_inactivity(from = "2020-01-01")
+op <- options(ons.cache_dir = tempdir())
+try(ons_inactivity(from = "2020-01-01"))
+options(op)
 }
 
 }
+\seealso{
+Other labour market: 
+\code{\link{ons_employment}()},
+\code{\link{ons_unemployment}()},
+\code{\link{ons_wages}()}
+}
+\concept{labour market}

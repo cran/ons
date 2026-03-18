@@ -41,7 +41,17 @@ from 1948 (levels) or 1955 (growth rates).
 }
 \examples{
 \donttest{
-ons_gdp(from = "2020-01-01")
+op <- options(ons.cache_dir = tempdir())
+try(ons_gdp(from = "2020-01-01"))
+options(op)
 }
 
 }
+\seealso{
+Other economic indicators: 
+\code{\link{ons_cpi}()},
+\code{\link{ons_monthly_gdp}()},
+\code{\link{ons_population}()},
+\code{\link{ons_productivity}()}
+}
+\concept{economic indicators}

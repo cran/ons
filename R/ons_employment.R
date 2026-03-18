@@ -21,9 +21,12 @@
 #'
 #' @examples
 #' \donttest{
-#' ons_employment(from = "2020-01-01")
+#' op <- options(ons.cache_dir = tempdir())
+#' try(ons_employment(from = "2020-01-01"))
+#' options(op)
 #' }
 #'
+#' @family labour market
 #' @export
 ons_employment <- function(group = c("total", "male", "female"),
                            from  = NULL,

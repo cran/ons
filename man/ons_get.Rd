@@ -11,7 +11,7 @@ ons_get(cdid, from = NULL, to = NULL, cache = TRUE)
 }
 \arguments{
 \item{cdid}{Character vector. One or more ONS CDID codes (e.g. \code{"IHYQ"}
-for quarterly GDP growth).}
+for quarterly GDP growth). Maximum 50 codes per call.}
 
 \item{from}{Date or character (YYYY-MM-DD). Start date filter. Defaults to
 \code{NULL} (all available data).}
@@ -40,7 +40,15 @@ CDID codes can be found by browsing the ONS time series explorer at
 }
 \examples{
 \donttest{
-ons_get("IHYQ", from = "2020-01-01")
+op <- options(ons.cache_dir = tempdir())
+try(ons_get("IHYQ", from = "2020-01-01"))
+options(op)
 }
 
 }
+\seealso{
+Other data access: 
+\code{\link{clear_cache}()},
+\code{\link{ons_search}()}
+}
+\concept{data access}

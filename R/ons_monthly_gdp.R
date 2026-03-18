@@ -19,9 +19,12 @@
 #'
 #' @examples
 #' \donttest{
-#' ons_monthly_gdp(from = "2020-01-01")
+#' op <- options(ons.cache_dir = tempdir())
+#' try(ons_monthly_gdp(from = "2020-01-01"))
+#' options(op)
 #' }
 #'
+#' @family economic indicators
 #' @export
 ons_monthly_gdp <- function(from  = NULL,
                             to    = NULL,

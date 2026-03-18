@@ -24,9 +24,12 @@
 #'
 #' @examples
 #' \donttest{
-#' ons_gdp(from = "2020-01-01")
+#' op <- options(ons.cache_dir = tempdir())
+#' try(ons_gdp(from = "2020-01-01"))
+#' options(op)
 #' }
 #'
+#' @family economic indicators
 #' @export
 ons_gdp <- function(measure = c("growth", "yoy", "level", "nominal"),
                     from    = NULL,

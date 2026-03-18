@@ -39,7 +39,15 @@ or value (amount spent) indices.
 }
 \examples{
 \donttest{
-ons_retail_sales(from = "2020-01-01")
+op <- options(ons.cache_dir = tempdir())
+try(ons_retail_sales(from = "2020-01-01"))
+options(op)
 }
 
 }
+\seealso{
+Other trade and prices: 
+\code{\link{ons_house_prices}()},
+\code{\link{ons_trade}()}
+}
+\concept{trade and prices}

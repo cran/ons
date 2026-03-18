@@ -39,7 +39,15 @@ from 1948.
 }
 \examples{
 \donttest{
-ons_trade(from = "2020-01-01")
+op <- options(ons.cache_dir = tempdir())
+try(ons_trade(from = "2020-01-01"))
+options(op)
 }
 
 }
+\seealso{
+Other trade and prices: 
+\code{\link{ons_house_prices}()},
+\code{\link{ons_retail_sales}()}
+}
+\concept{trade and prices}

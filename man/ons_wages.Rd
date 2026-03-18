@@ -40,7 +40,16 @@ ONS Labour Market Statistics. Available from 2000.
 }
 \examples{
 \donttest{
-ons_wages(from = "2020-01-01")
+op <- options(ons.cache_dir = tempdir())
+try(ons_wages(from = "2020-01-01"))
+options(op)
 }
 
 }
+\seealso{
+Other labour market: 
+\code{\link{ons_employment}()},
+\code{\link{ons_inactivity}()},
+\code{\link{ons_unemployment}()}
+}
+\concept{labour market}

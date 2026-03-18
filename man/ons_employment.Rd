@@ -38,7 +38,16 @@ from the ONS Labour Market Statistics. Available from 1971.
 }
 \examples{
 \donttest{
-ons_employment(from = "2020-01-01")
+op <- options(ons.cache_dir = tempdir())
+try(ons_employment(from = "2020-01-01"))
+options(op)
 }
 
 }
+\seealso{
+Other labour market: 
+\code{\link{ons_inactivity}()},
+\code{\link{ons_unemployment}()},
+\code{\link{ons_wages}()}
+}
+\concept{labour market}

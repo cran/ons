@@ -36,7 +36,15 @@ HM Land Registry, working backwards from the current month.
 }
 \examples{
 \donttest{
-ons_house_prices(from = "2020-01-01")
+op <- options(ons.cache_dir = tempdir())
+try(ons_house_prices(from = "2020-01-01"))
+options(op)
 }
 
 }
+\seealso{
+Other trade and prices: 
+\code{\link{ons_retail_sales}()},
+\code{\link{ons_trade}()}
+}
+\concept{trade and prices}

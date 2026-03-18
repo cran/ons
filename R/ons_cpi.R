@@ -22,9 +22,12 @@
 #'
 #' @examples
 #' \donttest{
-#' ons_cpi(from = "2020-01-01")
+#' op <- options(ons.cache_dir = tempdir())
+#' try(ons_cpi(from = "2020-01-01"))
+#' options(op)
 #' }
 #'
+#' @family economic indicators
 #' @export
 ons_cpi <- function(measure = c("cpi", "cpih", "rpi"),
                     type    = c("rate", "index"),

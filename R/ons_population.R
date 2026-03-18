@@ -19,9 +19,12 @@
 #'
 #' @examples
 #' \donttest{
-#' ons_population(from = "2000-01-01")
+#' op <- options(ons.cache_dir = tempdir())
+#' try(ons_population(from = "2000-01-01"))
+#' options(op)
 #' }
 #'
+#' @family economic indicators
 #' @export
 ons_population <- function(from  = NULL,
                            to    = NULL,

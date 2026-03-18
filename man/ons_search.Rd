@@ -31,7 +31,15 @@ Returns CDID codes, titles, and dataset information that can be used with
 }
 \examples{
 \donttest{
-ons_search("GDP growth")
+op <- options(ons.cache_dir = tempdir())
+try(ons_search("GDP growth"))
+options(op)
 }
 
 }
+\seealso{
+Other data access: 
+\code{\link{clear_cache}()},
+\code{\link{ons_get}()}
+}
+\concept{data access}

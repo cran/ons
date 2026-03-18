@@ -22,9 +22,12 @@
 #'
 #' @examples
 #' \donttest{
-#' ons_retail_sales(from = "2020-01-01")
+#' op <- options(ons.cache_dir = tempdir())
+#' try(ons_retail_sales(from = "2020-01-01"))
+#' options(op)
 #' }
 #'
+#' @family trade and prices
 #' @export
 ons_retail_sales <- function(type  = c("volume", "value"),
                              from  = NULL,

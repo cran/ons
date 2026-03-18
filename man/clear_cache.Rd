@@ -21,7 +21,15 @@ given number of days.
 }
 \examples{
 \donttest{
+op <- options(ons.cache_dir = tempdir())
 clear_cache()
+options(op)
 }
 
 }
+\seealso{
+Other data access: 
+\code{\link{ons_get}()},
+\code{\link{ons_search}()}
+}
+\concept{data access}
