@@ -1,6 +1,6 @@
 Package: ons
 Title: Download Data from the 'Office for National Statistics'
-Version: 0.1.4
+Version: 0.1.5
 Authors@R: 
     person("Charles", "Coverdale", , "charlesfcoverdale@gmail.com",
            role = c("aut", "cre"))
@@ -16,7 +16,6 @@ Description: Provides functions to download and tidy statistical data
 License: MIT + file LICENSE
 Encoding: UTF-8
 Language: en-GB
-RoxygenNote: 7.3.3
 Imports: cli (>= 3.6.0), httr2 (>= 1.0.0), tools
 Suggests: testthat (>= 3.0.0)
 Config/testthat/edition: 3
@@ -24,9 +23,10 @@ URL: https://charlescoverdale.github.io/ons/,
         https://github.com/charlescoverdale/ons
 BugReports: https://github.com/charlescoverdale/ons/issues
 Depends: R (>= 4.1.0)
+Config/roxygen2/version: 8.1.0
 NeedsCompilation: no
-Packaged: 2026-09-09 10:16:05 UTC; charlescoverdale
+Packaged: 2026-11-01 14:09:30 UTC; charlescoverdale
 Author: Charles Coverdale [aut, cre]
 Maintainer: Charles Coverdale <charlesfcoverdale@gmail.com>
 Repository: CRAN
-Date/Publication: 2026-09-09 10:40:14 UTC
+Date/Publication: 2026-11-01 16:20:08 UTC
